@@ -1,6 +1,6 @@
 # 与软件测试教学的职责边界
 
-本文件承载 §1.2 职责边界表、§2.12 协作约定、§4.1/§4.2 双向交接规范。
+本文件是 `SKILL.md`「与测试教学协作」一节的展开版，含职责划分、协作约定与双向交接规范。
 
 ## 1. 职责划分
 
@@ -144,7 +144,7 @@ learning-workspace/
 **规则**：
 
 - 开发 Skill 维护 `development/progress.md`，测试 Skill 维护 `testing/progress.md`；不得相互覆盖各自的学习记录。
-- 共享项目事实放在 `shared/`。
+- 共享项目事实放在 `shared/`；`project-overview.md` 由 `assets/project-analysis-template.md` 产出，`architecture.md`、`business-rules.md` 可由此拆分。
 - 共享资料应标注项目版本/Commit（如可取得）、更新时间、来源和未确认项。
 - 多个功能可使用功能编号或独立交接记录，避免覆盖历史。
 - 发现源码变更时重新核对相关规则。

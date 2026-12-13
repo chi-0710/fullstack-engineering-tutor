@@ -1,6 +1,8 @@
 # 项目分析模板
 
 > 用于已有项目的整体分析产出。填写时必须以实际源码为准，读不到的内容标「未核实」，不得推测。
+>
+> 产出建议保存为 `learning-workspace/learning/shared/project-overview.md`，供开发与测试两侧共用；`architecture.md`、`business-rules.md` 可由此拆分。
 
 ## 1. 项目基本信息
 

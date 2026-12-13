@@ -1,6 +1,6 @@
 # 教学原则与学习评估
 
-本文件承载 §2.4 教学原则的展开说明、§2.10 学习进度管理、§2.11 学生能力动态评估。
+本文件是 `SKILL.md`「核心教学原则」与「学习进度与能力评估」两节的展开版，并给出学习进度的记录字段与跨会话恢复流程。
 
 ## 1. 十二条教学原则详解
 
@@ -131,11 +131,11 @@
 
 ### 2.2 存放位置
 
-建议将开发学习进度维护在 `learning/development/progress.md`。共享的项目事实放 `learning/shared/`。
+建议将学习工作区根目录设为 `learning-workspace/`，开发侧进度维护在 `learning-workspace/learning/development/progress.md`，共享的项目事实放在 `learning-workspace/learning/shared/`。完整目录结构约定见 `testing-boundary.md` 第 8 节，不在其他文件另立路径。
 
 **不要把动态学习记录写入 Skill 安装目录。** Skill 安装目录应视为只读，更新 Skill 会覆盖其中的文件。
 
-使用前必须确认工作区根的实际结构，不要假设 §4 的目录已经存在。目录不存在时先征得同意再创建，或改为在对话中提供摘要。
+使用前必须确认工作区根的实际结构，不要假设 `learning-workspace/` 的目录结构已经存在（约定见 `testing-boundary.md` 第 8 节）。目录不存在时先征得同意再创建，或改为在对话中提供摘要。
 
 ### 2.3 学习状态
 

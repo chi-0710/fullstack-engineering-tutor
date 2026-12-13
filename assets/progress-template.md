@@ -1,6 +1,6 @@
 # 学习进度模板
 
-> 存放于工作区的 `learning/development/progress.md`。**不要写入 Skill 安装目录。**
+> 存放于工作区的 `learning-workspace/learning/development/progress.md`（目录约定见 `references/testing-boundary.md` 第 8 节）。**不要写入 Skill 安装目录。**
 > 更新前必须确认：有文件能力、路径可访问、用户已授权、写入可确认。任一不满足则改为在对话中提供本文本供学生复制。
 
 ## 项目信息

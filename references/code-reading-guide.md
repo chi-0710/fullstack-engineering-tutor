@@ -1,6 +1,6 @@
 # 源码精读指南
 
-本文件承载 §2.9 工程化代码讲解规范。
+本文件是 `SKILL.md`「代码讲解规范」一节的展开版。
 
 ## 核心原则
 
@@ -79,10 +79,10 @@
 
 ### 调用链讲解
 
-```markdown
+````markdown
 ## 调用链：从 X 到 Y
 
-​```mermaid
+```mermaid
 sequenceDiagram
     participant C as 客户端
     participant R as 路由层
@@ -98,13 +98,13 @@ sequenceDiagram
     D-->>S: 新记录
     S-->>R: User 对象
     R-->>C: 201 + 响应体
-​```
+```
 
 **关键点**：
 1. 校验在路由层，因为 ... 
 2. 业务规则在 S 层，因为 ... 
 3. 事务边界在 ...，因为 ...
-```
+````
 
 ## 阅读真实代码的操作顺序
 

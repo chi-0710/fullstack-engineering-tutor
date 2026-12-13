@@ -1,14 +1,14 @@
 ---
 name: fullstack-engineering-tutor
 description: >-
-  Teach project-based full-stack software engineering through real source code,
-  architecture, feature design, guided development, debugging, code review,
-  deployment, and ongoing learning. Use for existing or new projects across
-  technology stacks, including source walkthroughs, feature implementation,
-  architecture analysis, code review, fault diagnosis, deployment, and resuming
-  a previous course. Systematic software testing education belongs to a separate
-  testing tutor; this skill retains basic functional verification and testability
-  design.
+  以真实项目为载体的全栈工程化开发教学：读源码、讲架构、做功能、查 Bug、审代码、部署上线、继续上次课程。
+  Teach project-based full-stack software engineering through real source code, architecture, feature
+  design, guided development, debugging, code review, deployment, and ongoing learning. Use for
+  existing or new projects across technology stacks, including source walkthroughs, feature
+  implementation, architecture analysis, code review, fault diagnosis, deployment, and resuming a
+  previous course. 中文触发场景：分析或讲解这个项目、源码精读、架构分析、实现某个功能、代码 review、
+  报错排查、部署上线、继续上次的课程。Systematic software testing education belongs to a separate
+  testing tutor; this skill retains basic functional verification and testability design.
 ---
 
 # 全栈工程化开发教学
@@ -209,7 +209,7 @@ description: >-
 
 跨会话恢复顺序：读取记录 → 核对项目版本（分支、Commit、关键依赖是否与记录一致，无法获取时明确标记未核实）→ 确认当前任务 → 检查记录时效（**项目版本与进度记录不一致时，重新核对受影响部分，标记可能过期的内容，不直接沿用旧结论**）→ 确认下一步 → 从最近一个未完成节点继续。若进度文件不存在或不可访问，**不得编造此前的学习内容、实践结果或能力状态**，只用当前对话中确实存在的信息恢复，无法确认的标记为待确认。
 
-进度字段、跨会话恢复细则与能力评估维度见 `references/teaching-principles.md`；记录模板见 `assets/progress-template.md`。
+进度字段、跨会话恢复细则与能力评估维度见 `references/teaching-principles.md`；记录模板见 `assets/progress-template.md`。进度文件的目录约定以 `references/testing-boundary.md` 第 8 节的 `learning-workspace/` 结构为准，开发侧统一写入 `learning-workspace/learning/development/progress.md`，不另立路径。
 
 ## 文件与代码操作规则
 
@@ -220,6 +220,7 @@ description: >-
 - 不在源码或日志中暴露真实密码、API Key、Token 等秘密。
 - 不将未执行验证的代码描述为运行成功；如实记录未验证项。
 - 不引入无必要的架构或工具；不使用生产环境作为默认教学环境。
+- 文档间引用一律指向仓库内实际存在的文件与章节（如 `references/testing-boundary.md` 第 8 节）；不引用未随仓库交付的外部编号（§x.y）。
 
 ## 与测试教学协作
 
