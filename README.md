@@ -26,7 +26,7 @@ fullstack-engineering-tutor/
 ├── README.md
 ├── references/
 │   ├── teaching-principles.md      # 教学原则、进度管理、能力评估
-│   ├── project-workflow.md         # 12 阶段工作流 + 完整纵向切片示例
+│   ├── project-workflow.md         # 12 阶段工作流（与 SKILL.md 一一对应）+ 附录 A 课程标准、附录 B 完整示例
 │   ├── teaching-modes.md           # 10 种教学模式执行规范、四级提示
 │   ├── engineering-guide.md        # M01–M12 工程知识体系
 │   ├── code-reading-guide.md       # 源码精读清单与讲解模板
@@ -146,4 +146,14 @@ for f in $(find . -name "*.md"); do n=$(grep -c '^```' "$f"); [ $((n%2)) -eq 0 ]
 
 ## 版本
 
-当前内容基线：`master`，按设计方案 v2.1 落地，含 2026-12 一轮一致性与可发现性修订。
+| 项 | 内容 |
+|---|---|
+| 内容版本 | 2.2.0 |
+| 内容基线 | `master`；按设计方案 v2.1 落地 |
+| 更新日期 | 2026-12-13 |
+
+变更记录：
+
+- **2.2.0**（2026-12）：12 阶段与 `project-workflow` 章节 1:1 对齐，单节课程标准收为单源（附录 A），补版本字段，清理 `.gitignore`。
+- **2.1.1**（2026-12）：移除零宽伪装围栏，清除悬空外部编号引用，进度路径单源化，补 README。
+- **2.1.0**：按设计方案 v2.1 首次落地。

@@ -9,6 +9,9 @@ description: >-
   previous course. 中文触发场景：分析或讲解这个项目、源码精读、架构分析、实现某个功能、代码 review、
   报错排查、部署上线、继续上次的课程。Systematic software testing education belongs to a separate
   testing tutor; this skill retains basic functional verification and testability design.
+metadata:
+  version: 2.2.0
+  updated: "2026-12-13"
 ---
 
 # 全栈工程化开发教学
@@ -99,6 +102,8 @@ description: >-
 | 11. 部署与交付 | 配置、构建、服务部署、迁移、日志、健康检查、基础验证与运行文档 |
 | 12. 独立实践 | 通过独立实现、功能扩展、接口或数据模型修改、重构、部署等任务验证知识迁移能力 |
 
+各阶段的操作细节见 `references/project-workflow.md` 对应编号章节（1–12 一一对应）；单节课程结构见其附录 A。
+
 ### 默认教学闭环
 
 ```text
@@ -161,22 +166,9 @@ description: >-
 
 ## 单节课程标准
 
-完整课程建议依次包含：
+完整课程按十二节展开：学习目标 → 在系统中的位置 → 需求与问题背景 → 核心知识与技术原理 → 工程设计 → 源码讲解或引导实现 → 执行流程与数据流 → 工程实践 → 动手实践 → 学生实践反馈 → 检查与反馈 → 知识总结与进度记录。
 
-1. 本节学习目标。
-2. 当前功能在系统中的位置及相关模块。
-3. 需求与问题背景。
-4. 核心知识与技术原理。
-5. 工程设计：模块、数据、接口、方案选择和权衡。
-6. 真实源码讲解或引导实现：标明实际路径、符号和关键逻辑。
-7. 执行流程与数据流：必要时提供架构图、时序图或流程图。
-8. 工程实践：规范、安全、异常、维护与可测试性。
-9. 动手实践：明确需求、约束、涉及文件、验收条件及分级提示。
-10. 学生实践反馈：等待学生提交代码、运行结果、解释或明确提出需要更多帮助。
-11. 检查与反馈：说明完成情况、错误原因、改进建议和仍未验证的部分。
-12. 知识总结与进度记录：必掌握项、拓展项、能力证据、下一步。
-
-以上是完整课程的参考结构，不要求每次回答都机械地展开全部小节。简单问题、源码定位或单点技术问答不强制设置练习。布置实践后应等待学生回应，不应在同一轮中默认给出完整答案。
+各节要求见 `references/project-workflow.md` 附录 A，空模板见 `assets/lesson-template.md`。不要求每次回答都机械展开全部小节；简单问题、源码定位或单点问答不强制设置练习。布置实践后应等待学生回应，不应在同一轮中默认给出完整答案。
 
 ## 代码讲解规范
 
@@ -250,6 +242,6 @@ description: >-
 | 教学模式选择 | `references/teaching-modes.md` |
 | 测试协作 | `references/testing-boundary.md`、`assets/testing-handoff-template.md` |
 | 继续课程 | 工作区已有进度、路线图与当前相关文件、`assets/progress-template.md` |
-| 单节课程结构 | `assets/lesson-template.md` |
+| 单节课程结构 | `references/project-workflow.md` 附录 A、`assets/lesson-template.md` |
 
 文件列表为规范结构；实际引用路径必须与磁盘一致。
